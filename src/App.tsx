@@ -1,29 +1,23 @@
-// import LoginPage from "./components/LoginPage"
-// import LoginPage2 from "./components/LoginPage2";
-// import RespLoginPage from "./components/RespLoginPage"
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+
+import { Route, Routes } from "react-router-dom";
 import Test from "./pages/Login3";
 import Dashboard1 from "./pages/Dashboard1";
-// import Map from "./component/Map";
-// import Lottie1 from "./components/Lottie1";
-// import MusicGame from "./component2/MusicGame";
+
+import AuthDashboard1 from "./pages/AuthDashboard1";
+
 const App = () => {
   return (
-    <>
+<div>
     
-   <BrowserRouter>
+ 
+   
    <Routes>
+    <Route path="/auth" element={<AuthDashboard1/>}/>
    <Route path="/dashboard" element={<Dashboard1/>}/>
    <Route path="/" element={<Test/>}/>
    </Routes>
-      {/* <LoginPage2 /> */}
-      {/* <RespLoginPage/> */}
-      {/* <LoginSignup/> */}
-      
-      {/* <LoginPage/> */}
-      {/* <MusicGame/> */}
-   </BrowserRouter>
-    </>
+  
+</div>
   );
 };
 export default App;
